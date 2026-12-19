@@ -9,7 +9,7 @@ Ailemin Trendyol'da satış yapan aydınlatma işinde siparişin gerçek kârın
 | Proje | Ne | Durum |
 |---|---|---|
 | [marjin-erp](https://github.com/MYusufKocyigit-5/marjin-erp) | Trendyol siparişlerinden kâr hesabı yapan masaüstü program (Python, PyQt6, SQLite) | Bitti, yerini Lukren aldı |
-| [eczane-sistemi](https://github.com/MYusufKocyigit-5/eczane-sistemi) | Eczane stok ve reçete sistemi, 4 kişilik ekip projesi (Django REST, React) | Geliştiriliyor |
+| [eczane-sistemi](https://github.com/MYusufKocyigit-5/eczane-sistemi) | Eczane stok ve reçete sistemi, 4 kişilik ekip projesi (Django REST, React) | Bitti |
 | [careflow](https://github.com/MYusufKocyigit-5/careflow) | Hasta mesajlarını personel onayıyla yanıtlayan otomasyon prototipi, sentetik veri (FastAPI, n8n) | Prototip |
 | [orkestra-mimari](https://github.com/MYusufKocyigit-5/orkestra-mimari) | İşletmede hangi işin kuralla, hangisinin yapay zekâyla yapılacağına karar veren sistem, 5 kişilik ekip | Tasarım aşaması, kod yok |
 
