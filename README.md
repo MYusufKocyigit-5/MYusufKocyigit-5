@@ -2,7 +2,7 @@
 
 İstanbul Aydın Üniversitesi, Yönetim Bilişim Sistemleri 3. sınıf.
 
-Ailemin Trendyol'da satış yapan aydınlatma işinde siparişin gerçek kârını göremiyorduk; bunun için Marjin'i yazdım. Şimdi onun devamı olan Lukren üzerinde çalışıyorum (kapalı kaynak, istenirse canlı gösterebilirim). İlgilendiğim konu, yapay zekâ ajanlarının şirket verisine ve iş akışlarına güvenli şekilde bağlanması.
+İlgilendiğim konu, yapay zekâ ajanlarının şirket verisine ve iş akışlarına güvenli şekilde bağlanması. Şu an Marjin'in devamı olan Lukren üzerinde çalışıyorum (kapalı kaynak, istenirse canlı gösterebilirim).
 
 **Depolar**
 
